@@ -1,0 +1,1 @@
+# gurita_merah_biru
