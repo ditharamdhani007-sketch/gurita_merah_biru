@@ -1,5 +1,5 @@
 Memberikan peringatan kepada AI Anda sebelum menjawab: memori bersama antara ChatGPT, Claude, dan agen pengkodean Anda, ditambahkan hanya jika diperlukan.
-https://github.com/0x4m4#hi-there-im-gurita-merah-biru
+https://github.com/gurita_merah_biru#hi-there-im-gurita-merah-biru
 🧑‍💻 Tentang Saya
 Saya adalah seorang Peneliti Keamanan Siber berpengalaman dengan keahlian dalam penilaian kerentanan, eksploitasi web, intelijen ancaman, forensik digital, dan pengujian penetrasi. Fokus saya adalah mengidentifikasi dan mengurangi risiko keamanan, melakukan analisis menyeluruh, dan menghasilkan laporan teknis yang detail.
 
