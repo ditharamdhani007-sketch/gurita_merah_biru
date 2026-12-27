@@ -6,7 +6,7 @@ Saya adalah seorang Peneliti Keamanan Siber berpengalaman dengan keahlian dalam 
 Saat ini memimpin operasi keamanan siber di Lyrie.ai , membangun perangkat keamanan ofensif otonom yang didukung oleh AI.
 
 📫 Hubungi Saya:
-Email: contact@0x4m4.com | gurita_merah_biru@lyrie.ai
+Email: contact@gurita_merah_biru.com | gurita_merah_biru@lyrie.ai
 LinkedIn: Profil Saya
 Situs web: gurita_merah_biru.com
 💼 Peran Saat Ini
